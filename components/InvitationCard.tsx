@@ -70,7 +70,7 @@ export const InvitationCard: React.FC<InvitationCardProps> = ({ guestName }) => 
         <div className="text-center space-y-2 mb-8">
           <p className="text-gray-300 font-sans text-sm md:text-base leading-relaxed">
             A turma <strong className="text-white">3A – Ensino Médio</strong><br/>
-            da Escola <strong className="text-white">E.Q.E. Daniel de Carvalho</strong><br/>
+            da <strong className="text-white">E.Q.E. Daniel de Carvalho</strong><br/>
             tem a honra de convidar
           </p>
         </div>
@@ -80,7 +80,7 @@ export const InvitationCard: React.FC<InvitationCardProps> = ({ guestName }) => 
           {guestName ? (
             <div className="w-full">
               <p className="text-center text-xs text-gold-500 uppercase tracking-widest mb-1 opacity-80">
-                Especialmente para
+                Especialmente para cerimônia de formatura
               </p>
               <TypewriterName text={formatName(guestName)} />
             </div>
