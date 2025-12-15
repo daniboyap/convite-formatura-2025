@@ -89,7 +89,7 @@ export const InvitationCard: React.FC<InvitationCardProps> = ({ guestName }) => 
               <p className="text-center text-xs text-gold-500 uppercase tracking-widest mb-1 opacity-80">
                 Você e sua família
               </p>
-              <TypewriterName text="Convidado Especial" />
+              <TypewriterName text="Convidado(a)" />
             </div>
           )}
         </div>
