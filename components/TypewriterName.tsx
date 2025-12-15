@@ -35,7 +35,7 @@ export const TypewriterName: React.FC<TypewriterNameProps> = ({ text }) => {
 
   return (
     <motion.h2
-      className="text-4xl md:text-5xl font-handwriting text-gold-400 leading-normal text-center my-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]"
+      className="text-2xl md:text-4xl font-handwriting text-gold-400 leading-normal text-center my-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] px-4"
       variants={containerVariants}
       initial="hidden"
       animate="visible"
@@ -43,7 +43,7 @@ export const TypewriterName: React.FC<TypewriterNameProps> = ({ text }) => {
     >
       {characters.map((char, index) => (
         <motion.span key={`${char}-${index}`} variants={childVariants}>
-          {char === " " ? "\u00A0" : char}
+          {char}
         </motion.span>
       ))}
     </motion.h2>
